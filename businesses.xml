@@ -3758,11 +3758,13 @@
     <!-- {0} = Colour name -->
     <Entry Id="stp_sold_service_wheel_color">
         <String xml:lang="en-US">{0} Wheel Color</String>
+        <String xml:lang="nl-NL">{0} Kleur van de wielen</String>
     </Entry>
 
     <!-- {0} = Colour name -->
     <Entry Id="stp_sold_service_tyre_smoke">
         <String xml:lang="en-US">Tire Smoke Color ({0})</String>
+        <String xml:lang="nl-NL">{0} Kleur van de Rook</String>
     </Entry>
 
     <!-- {0} = Player -->
