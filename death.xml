@@ -1162,6 +1162,7 @@
     <Entry Id="in_duel">
         <String xml:lang="en-US">in a ~y~duel~s~</String>
         <String xml:lang="de-DE">in einem ~y~Duell~s~</String>
+        <String xml:lang="nl-NL">in een ~y~duel~s~</String>
     </Entry>
 
     <Entry Id="paramedic_revived">
@@ -1909,6 +1910,7 @@
         <String xml:lang="vi-VN">Gọi nhân viên y tế</String>
         <String xml:lang="fr-FR">Alerter le médecin</String>
         <String xml:lang="pl-PL">Powiadom medyka</String>
+        <String xml:lang="nl-NL">Ping Medic</String>
     </Entry>
 
     <Entry Id="ping_medic_cooldown">
@@ -1927,6 +1929,7 @@
         <String xml:lang="fr-FR">Vous pourrez alerter à nouveau {0}</String>
 
         <String xml:lang="pl-PL">Możesz powiadomić ponownie za {0}</String>
+        <String xml:lang="nl-NL">Je kunt nogmaals een ping sturen naar {0}</String>
     </Entry>
 
     <!-- Recommended frequency on respawn -->
@@ -1996,6 +1999,7 @@
     <Entry Id="kill_msg_distance">
         <String xml:lang="en-US">{0} ~s~killed {1} ~s~from {4} {2} {3}</String>
         <String xml:lang="de-DE">{0} ~s~hat {1} ~s~aus {4} {2} {3} getötet</String>
+        <String xml:lang="nl-NL">{0} ~s~gedood {1} ~s~uit {4} {2} {3}</String>
     </Entry>
 
     <!-- nullnull{0} = Job name (for example: Police Officer) -->
